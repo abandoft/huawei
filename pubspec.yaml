@@ -15,7 +15,7 @@ environment:
   flutter: '>=3.35.0'
 
 dependencies:
-  ohos: ^1.1.0
+  ohos: ^1.2.0
   flutter:
     sdk: flutter
 
