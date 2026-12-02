@@ -1,3 +1,7 @@
+## 1.0.2
+
+- Updated the `ohos` dependency to 1.2.0.
+
 ## 1.0.1
 
 - Standard Flutter apps can now import `huawei_ohos.dart`.
