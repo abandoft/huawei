@@ -1,5 +1,5 @@
-import 'package:ohos/ohos.dart' show OhosTarget;
 import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:huawei/huawei_ohos.dart';
 
@@ -373,10 +373,10 @@ class PanelExample extends StatefulWidget {
 
 class _PanelExampleState extends State<PanelExample> {
   final controller = HuaweiLoginController();
-  final options = HuaweiLoginPanelOptions(
+  static const options = HuaweiLoginPanelOptions(
     appName: 'Account Kit 示例',
-    appIcon: OhosTarget.host('example.accountIcon'),
-    privacyText: const [
+    appIcon: 'resource://RAWFILE/account.svg',
+    privacyText: [
       HuaweiPrivacyText('我已阅读并同意'),
       HuaweiPrivacyText('示例数据使用说明', tag: 'privacy', link: true),
     ],

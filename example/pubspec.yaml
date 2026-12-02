@@ -1,5 +1,5 @@
 name: huawei_example
-description: HarmonyOS Account Kit 登录、授权和身份验证示例。
+description: Demonstrates sign-in, authorization, and identity verification with HarmonyOS Account Kit.
 publish_to: none
 version: 1.0.0+1
 
@@ -7,7 +7,6 @@ environment:
   sdk: '>=3.9.2 <4.0.0'
 
 dependencies:
-  ohos: ^1.1.0
   flutter:
     sdk: flutter
   huawei:
@@ -16,10 +15,6 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
-dependency_overrides:
-  ohos:
-    path: ../../ohos
 
 flutter:
   uses-material-design: true
