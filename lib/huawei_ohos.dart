@@ -5,10 +5,12 @@
 /// shared by Flutter targets.
 library;
 
-import 'package:ohos/ohos.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart';
+import 'package:ohos/ohos.dart';
+
 import 'src/login_components.dart';
+
 export 'huawei.dart';
 
 /// Embeds a native sign-in button in a HarmonyOS Flutter page.

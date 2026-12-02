@@ -275,7 +275,7 @@ class HuaweiAuthentication {
   }
 }
 
-T _enumValue<T>(List<T> values, num index, String operation) {
+T _enumValue<T extends Enum>(List<T> values, num index, String operation) {
   if (index is! int || index < 0 || index >= values.length) {
     throw HuaweiException(HuaweiErrorKind.invalidResponse, operation);
   }
