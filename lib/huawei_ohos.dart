@@ -1,8 +1,8 @@
-/// Native HUAWEI ID sign-in widgets for apps built with the HarmonyOS Flutter SDK.
+/// Native HUAWEI ID sign-in widgets for HarmonyOS.
 ///
-/// Use [HuaweiLoginButton] on a sign-in page or [HuaweiLoginPanel] for the
-/// system panel. Import `package:huawei/huawei.dart` for account services
-/// shared by Flutter targets.
+/// Apps can import this library with either Flutter SDK. Use [HuaweiLoginButton]
+/// or [HuaweiLoginPanel] when the device reports the `loginComponents`
+/// capability. The HarmonyOS Flutter SDK renders the native controls.
 library;
 
 import 'package:flutter/services.dart';
@@ -76,7 +76,23 @@ class _LoginView extends StatefulWidget {
   State<_LoginView> createState() => _LoginViewState();
 }
 
-class _LoginViewState extends State<_LoginView> {
+// The unqualified OhosView call resolves to the imported SDK constructor on
+// HarmonyOS Flutter. Dart looks up inherited members only if that name is
+// absent from the library, as it is on upstream Flutter.
+mixin _UnsupportedViewHost {
+  // Keep the SDK constructor's spelling for that lookup.
+  // ignore: non_constant_identifier_names
+  Widget OhosView({
+    Key? key,
+    required String viewType,
+    Object? creationParams,
+    MessageCodec<Object?>? creationParamsCodec,
+  }) => throw UnsupportedError(
+    'Native HUAWEI ID sign-in controls require the HarmonyOS Flutter SDK.',
+  );
+}
+
+class _LoginViewState extends State<_LoginView> with _UnsupportedViewHost {
   late Future<OhosViewContent> _content;
 
   @override
