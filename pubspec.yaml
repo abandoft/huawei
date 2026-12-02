@@ -1,6 +1,6 @@
 name: huawei
 description: HarmonyOS Account Kit for Flutter, with account authorization, native login components and identity verification.
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/abandoft
 
 topics:
