@@ -1,0 +1,29 @@
+name: huawei
+description: HarmonyOS Account Kit for Flutter, with account authorization, native login components and identity verification.
+version: 1.0.0
+homepage: https://github.com/abandoft
+
+topics:
+  - hms
+  - ohos
+  - huawei
+  - harmonyos
+  - authentication
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+  flutter: '>=3.35.0'
+
+dependencies:
+  ohos: ^1.1.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+dependency_overrides:
+  ohos:
+    path: ../ohos
