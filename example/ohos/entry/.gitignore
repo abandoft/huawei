@@ -4,4 +4,6 @@
 /build
 /.cxx
 /.test
-GeneratedPluginRegistrant.ets
+/src/main/ets/plugins/GeneratedPluginRegistrant.ets
+/src/main/resources/rawfile/buildinfo.json5
+/src/main/resources/rawfile/framesconfig.json

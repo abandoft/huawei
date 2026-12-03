@@ -1,9 +1,10 @@
 /node_modules
-/oh_modules
+oh_modules
 /local.properties
 /.idea
 **/build
-/.hvigor
+.hvigor/
+.preview/
 .cxx
 /.clangd
 /.clang-format
@@ -13,6 +14,7 @@
 **/oh-package-lock.json5
 /package.json
 /package-lock.json
+/har/
 
 **/src/main/resources/rawfile/flutter_assets/
 **/libs/**/libapp.so

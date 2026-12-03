@@ -1,28 +1,25 @@
+# Dart and Flutter
 .dart_tool/
-.flutter-plugins*
 .pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
 build/
 coverage/
-doc/api/
-pubspec.lock
+**/doc/api/
+
+# Local tools and signing
 *.log
 .DS_Store
 .idea/
 *.iml
 .gradle/
-.hvigor/
-oh_modules/
 node_modules/
-har/
-oh-package-lock.json5
-BuildProfile.ets
 local.properties
-**/src/main/resources/rawfile/buildinfo.json5
-**/src/main/resources/rawfile/framesconfig.json
-**/src/main/ets/plugins/GeneratedPluginRegistrant.ets
 *.p12
+*.pfx
 *.p7b
 *.jks
 *.keystore
 *.mobileprovision
-pubspec_overrides.yaml
